@@ -3,29 +3,212 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NomNom</title>
-<meta name="description" content="NomNom — a food diary for babies starting solids. Support and privacy policy.">
+<title>NomNom: Baby Food &amp; Weaning — an app for starting solids</title>
+<meta name="description" content="A food diary, serving guides, recipes and allergens one at a time, in one app for parents starting solids. Free for iPhone, iPad and Android. No sign-up.">
+<link rel="canonical" href="https://devfedor.github.io/nomnom-site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devfedor.github.io/nomnom-site/">
+<meta property="og:title" content="NomNom: Baby Food &amp; Weaning — an app for starting solids">
+<meta property="og:description" content="A food diary, serving guides, recipes and allergens one at a time, in one app for parents starting solids. Free for iPhone, iPad and Android. No sign-up.">
+<meta property="og:image" content="https://devfedor.github.io/nomnom-site/icon.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<main class="home">
-<img class="home-icon" src="icon.png" alt="" width="96" height="96">
-<h1>NomNom</h1>
-<p class="lead">Starting solids, step by step.</p>
-<ul class="lang-list">
-<li lang="en"><span class="lang-name">English</span><a href="en/">Support</a><a href="en/privacy.html">Privacy</a></li>
-<li lang="ru"><span class="lang-name">Русский</span><a href="ru/">Поддержка</a><a href="ru/privacy.html">Конфиденциальность</a></li>
-<li lang="fr"><span class="lang-name">Français</span><a href="fr/">Assistance</a><a href="fr/privacy.html">Confidentialité</a></li>
-<li lang="es"><span class="lang-name">Español</span><a href="es/">Soporte</a><a href="es/privacy.html">Privacidad</a></li>
-<li lang="de"><span class="lang-name">Deutsch</span><a href="de/">Support</a><a href="de/privacy.html">Datenschutz</a></li>
-<li lang="pt-BR"><span class="lang-name">Português (Brasil)</span><a href="pt-br/">Suporte</a><a href="pt-br/privacy.html">Privacidade</a></li>
-<li lang="id"><span class="lang-name">Bahasa Indonesia</span><a href="id/">Dukungan</a><a href="id/privacy.html">Privasi</a></li>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">NomNom</a>
+<nav class="site-nav" aria-label="Sections">
+<a class="optional" href="#features">Features</a>
+<a class="optional" href="#faq">FAQ</a>
+<a class="optional" href="#about">About</a>
+<a href="en/">Support</a>
+<a href="en/privacy.html">Privacy</a>
+</nav>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<h1>Starting solids, one calm step at a time</h1>
+<p class="lead">A food diary, serving guides, recipes and allergens one at a time, all in one app. No sign-up: your baby's diary stays on your phone.</p>
+<div class="stores">
+<a class="store" href="https://apps.apple.com/app/id6820342624?pt=27714800&amp;ct=website&amp;mt=8"><small>Download on the</small><b>App Store</b></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.nomnombaby.app"><small>Get it on</small><b>Google Play</b></a>
+</div>
+<p class="fine">Free · iPhone, iPad and Android</p>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="phone back"><img src="screens/02-serving.webp" alt="" width="640" height="1391" decoding="async"></div>
+<div class="phone front"><img src="screens/01-home.webp" alt="" width="640" height="1391" decoding="async"></div>
+<img class="float" src="foods/tomato.webp" alt="" width="220" height="220" style="left:2%;top:4%;--size:96px;--rot:-8deg;animation-delay:0.0s">
+<img class="float" src="foods/avocado.webp" alt="" width="220" height="220" style="left:-2%;top:62%;--size:104px;--rot:-6deg;animation-delay:-1.3s">
+<img class="float" src="foods/blueberry.webp" alt="" width="220" height="220" style="left:78%;top:-2%;--size:88px;--rot:0deg;animation-delay:-2.6s">
+<img class="float" src="foods/banana.webp" alt="" width="220" height="220" style="left:84%;top:44%;--size:110px;--rot:10deg;animation-delay:-3.9000000000000004s">
+<img class="float" src="foods/broccoli.webp" alt="" width="220" height="220" style="left:60%;top:80%;--size:96px;--rot:4deg;animation-delay:-5.2s">
+<img class="float far" src="foods/watermelon.webp" alt="" width="220" height="220" style="left:28%;top:86%;--size:84px;--rot:-4deg;animation-delay:-6.5s">
+</div>
+</div>
+<svg class="hills" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 70 C 260 20, 520 120, 820 96 C 1060 78, 1250 20, 1440 52 L1440 170 L0 170 Z" style="fill:var(--green-soft)"/>
+<path d="M0 122 C 300 86, 560 150, 900 128 C 1140 112, 1300 92, 1440 108 L1440 170 L0 170 Z" style="fill:var(--brand-soft)"/>
+</svg>
+</section>
+<section class="facts" aria-label="What's inside"><ul class="wrap facts-grid">
+<li class="fact"><div class="tile"><img class="food" src="foods/apple.webp" alt="" width="40" height="40" loading="lazy" decoding="async" style="--s:40px"></div><div><b>207</b><span>foods</span></div></li>
+<li class="fact"><div class="tile"><img class="food" src="foods/avocado.webp" alt="" width="40" height="40" loading="lazy" decoding="async" style="--s:40px"></div><div><b>60</b><span>serving guides</span></div></li>
+<li class="fact"><div class="tile"><img class="food" src="foods/chickenEggs.webp" alt="" width="40" height="40" loading="lazy" decoding="async" style="--s:40px"></div><div><b>124</b><span>recipes</span></div></li>
+<li class="fact"><div class="tile"><img class="food" src="foods/peanut.webp" alt="" width="40" height="40" loading="lazy" decoding="async" style="--s:40px"></div><div><b>14</b><span>allergens</span></div></li>
+<li class="fact"><div class="tile"><img class="food" src="foods/broccoli.webp" alt="" width="40" height="40" loading="lazy" decoding="async" style="--s:40px"></div><div><b>31</b><span>starter plates</span></div></li>
+</ul></section>
+<section class="section" id="features">
+<div class="wrap">
+<div class="section-head">
+<h2>Everything about starting solids, in one app</h2>
+<p>Log a tasting, check how to cut a food and see what to offer tomorrow, without spreadsheets in your notes or searching through group chats.</p>
+</div>
+<div class="tour">
+<ul class="tour-list" id="tour">
+<li class="tour-item on">
+<button type="button" aria-expanded="true" data-screen="01-home"><span class="tile"><img class="food" src="foods/pear.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Your diary in one tap</h3></button>
+<div class="more"><p>Offered something new? One tap and it's in the diary. Note whether your baby liked it, log a tasting you forgot yesterday and see the whole month in the calendar.</p><div class="phone"><img src="screens/01-home.webp" alt="App screen: Your diary in one tap" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="02-serving"><span class="tile"><img class="food" src="foods/avocado.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>How to serve each food</h3></button>
+<div class="more"><p>60 serving guides show how to cook and cut a food for your baby's age, and which shapes need extra care because of choking risk.</p><div class="phone"><img src="screens/02-serving.webp" alt="App screen: How to serve each food" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="03-recipes"><span class="tile"><img class="food" src="foods/blueberry.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Recipes for your baby</h3></button>
+<div class="more"><p>124 recipes with age, cooking time and serving tips. NomNom shows which dishes use only foods your baby already knows. On iPhone and iPad.</p><div class="phone"><img src="screens/03-recipes.webp" alt="App screen: Recipes for your baby" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="04-allergens"><span class="tile"><img class="food" src="foods/peanut.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Allergens, one at a time</h3></button>
+<div class="more"><p>14 common allergens, three trials each. See what's already introduced, where to go next and when it's time to repeat.</p><div class="phone"><img src="screens/04-allergens.webp" alt="App screen: Allergens, one at a time" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="06-statistics"><span class="tile"><img class="food" src="foods/carrot.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Progress at a glance</h3></button>
+<div class="more"><p>How many of 207 foods your baby has tried, which food groups are falling behind and how long your daily streak is.</p><div class="phone"><img src="screens/06-statistics.webp" alt="App screen: Progress at a glance" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="08-plates"><span class="tile"><img class="food" src="foods/buckwheat.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Starter plates</h3></button>
+<div class="more"><p>Balanced plate ideas with vegetables, fruits, grains and protein, from simple to more varied.</p><div class="phone"><img src="screens/08-plates.webp" alt="App screen: Starter plates" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
+<li class="tour-item">
+<button type="button" aria-expanded="false" data-screen="07-widgets"><span class="tile"><img class="food" src="foods/banana.webp" alt="" width="38" height="38" loading="lazy" decoding="async" style="--s:38px"></span><h3>Widgets and reminders</h3></button>
+<div class="more"><p>A Home Screen widget suggests what to offer today: the next allergen trial and a new food.</p><div class="phone"><img src="screens/07-widgets.webp" alt="App screen: Widgets and reminders" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</li>
 </ul>
+<div class="tour-stage" aria-hidden="true"><div class="phone"><img id="tour-shot" src="screens/01-home.webp" alt="" width="640" height="1391" loading="lazy" decoding="async"></div></div>
+</div>
+</div>
+</section>
+<section class="section approach">
+<div class="wrap approach-grid">
+<div>
+<h2>No strict schedules</h2>
+<blockquote>“There’s no single right plan for starting solids. Every family ends up with its own, and that’s the one that suits your baby best — because it’s built around your family’s food habits and traditions.”</blockquote>
+<cite>Tip of the day from the app</cite>
+<p class="lead">Spoon-fed purées, baby-led weaning or a bit of both: NomNom fits the way you feed.</p>
+</div>
+<ul class="tips">
+<li class="card"><img class="food" src="foods/broccoli.webp" alt="" width="44" height="44" loading="lazy" decoding="async" style="--s:44px"><p>Choose first foods by what’s available where you live and what’s in season, not by a strict schedule. The first vegetable doesn’t have to be zucchini — any fresh local vegetable your family cooks with works just as well.</p></li>
+<li class="card"><img class="food" src="foods/banana.webp" alt="" width="44" height="44" loading="lazy" decoding="async" style="--s:44px"><p>It’s fine to put several foods on the plate at one meal and to offer something new every day. Your baby gets a choice, and the chance that at least something gets eaten goes up.</p></li>
+<li class="card"><img class="food" src="foods/apple.webp" alt="" width="44" height="44" loading="lazy" decoding="async" style="--s:44px"><p>Don’t lose heart if your baby refuses a meal or a particular food. Keep offering it and eat the same food together.</p></li>
+</ul>
+</div>
+</section>
+<section class="section">
+<ul class="wrap trust">
+<li class="card">
+<div class="ic" style="background:var(--green-soft);color:var(--green-ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+<h3>No sign-up</h3>
+<p>No account needed. Your baby's diary, profile and photo stay only on your phone. We don't receive them.</p>
+</li>
+<li class="card">
+<div class="ic" style="background:var(--brand-soft);color:var(--brand-ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div>
+<h3>A summary for your pediatrician</h3>
+<p>Before an appointment, create a PDF with allergen trial dates, allergy marks and every food your baby has tried.</p>
+</li>
+<li class="card">
+<div class="ic" style="background:var(--lilac-soft);color:var(--lilac-ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></div>
+<h3>Gentle reminders</h3>
+<p>Repeat an allergen trial two days later, offer a turned-down food again and look back at your week.</p>
+</li>
+</ul>
+</section>
+<section class="section faq" id="faq" style="padding-top:0">
+<div class="wrap narrow">
+<h2>Frequently asked questions</h2>
+<details open><summary>Where is my baby's diary stored?</summary><p>Only on your phone, inside the app. There's no account, and we don't receive your diary, your baby's profile or photo.</p></details>
+<details><summary>How much does NomNom cost?</summary><p>NomNom is free: the diary, serving guides, recipes, allergens and the summary for your pediatrician are all available at no cost, with no ads.</p></details>
+<details><summary>Is there an Android version?</summary><p>Yes, NomNom is on Google Play. Recipes are on iPhone and iPad for now. Moving the diary between iPhone and Android isn't possible yet.</p></details>
+<details><summary>Can two parents keep one diary?</summary><p>Not yet: the diary lives on one phone and doesn't sync between devices. If this matters to you, let us know at <a href="mailto:nomnom.questions@gmail.com">nomnom.questions@gmail.com</a>.</p></details>
+<details><summary>Does NomNom replace a pediatrician?</summary><p>No. The app provides general information about starting solids. If you have questions about your baby's health or allergies, talk to your pediatrician.</p></details>
+</div>
+</section>
+<section class="section about" id="about">
+<div class="wrap about-grid">
+<div>
+<h2>About NomNom</h2>
+<p class="lead">NomNom is an independent app designed and developed by Fedor Semenchenko. It's available worldwide on the App Store for iPhone and iPad and on Google Play for Android.</p>
+<dl class="card about-rows">
+<div><dt>App</dt><dd>NomNom: Baby Food & Weaning</dd></div>
+<div><dt>Developer</dt><dd>Fedor Semenchenko</dd></div>
+<div><dt>Platforms</dt><dd>iPhone, iPad, Android</dd></div>
+<div><dt>Price</dt><dd>Free, no ads</dd></div>
+<div><dt>Languages</dt><dd>English, Spanish, French, German, Portuguese, Russian, Indonesian</dd></div>
+<div><dt>Contact</dt><dd><a href="mailto:nomnom.questions@gmail.com">nomnom.questions@gmail.com</a></dd></div>
+</dl>
+</div>
+<div class="help">
+<h3>Help and policies</h3>
+<a class="card link-card" href="en/"><b>Support</b><span>Answers to common questions and how to reach us.</span></a>
+<a class="card link-card" href="en/privacy.html"><b>Privacy Policy</b><span>What data the app handles, why, and what choices you have.</span></a>
+</div>
+</div>
+</section>
+<section class="download" id="download">
+<div class="wrap">
+<h2>Start your baby's food diary today</h2>
+<p>You can log the first tasting a minute after installing.</p>
+<div class="stores">
+<a class="store" href="https://apps.apple.com/app/id6820342624?pt=27714800&amp;ct=website&amp;mt=8"><small>Download on the</small><b>App Store</b></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.nomnombaby.app"><small>Get it on</small><b>Google Play</b></a>
+</div>
+</div>
+</section>
 </main>
-<footer>
-<p>© 2026 Fedor Semenchenko · <a href="mailto:nomnom.questions@gmail.com">nomnom.questions@gmail.com</a></p>
-</footer>
+<footer class="site-foot"><div class="wrap">
+<nav aria-label="Footer">
+<a href="en/">Support</a>
+<a href="en/privacy.html">Privacy</a>
+<a href="mailto:nomnom.questions@gmail.com">nomnom.questions@gmail.com</a>
+</nav>
+<div class="langs"><span>Support and privacy policy in other languages:</span>
+<a href="ru/" lang="ru">Русский</a>
+<a href="fr/" lang="fr">Français</a>
+<a href="es/" lang="es">Español</a>
+<a href="de/" lang="de">Deutsch</a>
+<a href="pt-br/" lang="pt-BR">Português (Brasil)</a>
+<a href="id/" lang="id">Bahasa Indonesia</a>
+</div>
+<p>© 2026 Fedor Semenchenko. NomNom provides general information and doesn't replace advice from your pediatrician.</p>
+</div></footer>
+<script>
+(() => {
+  const list = document.getElementById("tour"), shot = document.getElementById("tour-shot");
+  list.addEventListener("click", e => {
+    const button = e.target.closest("button[data-screen]");
+    if (!button) return;
+    list.querySelectorAll(".tour-item").forEach(item => {
+      const on = item.contains(button);
+      item.classList.toggle("on", on);
+      item.querySelector("button").setAttribute("aria-expanded", String(on));
+    });
+    shot.style.opacity = 0;
+    setTimeout(() => { shot.src = `screens/${button.dataset.screen}.webp`; shot.style.opacity = 1; }, 160);
+  });
+})();
+</script>
 </body>
 </html>
